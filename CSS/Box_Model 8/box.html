@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box</title>
+
+    <style>
+
+        /*Universaly add border box so it removes excess size by padding and border*/
+        *{
+            box-sizing: border-box;
+
+            /*margin 0 and padding 0 it removes by default space in webpages*/
+            margin: 0;
+            padding: 0;
+        }
+        div{
+            height: 100px;
+            width: 100px;
+            border: 2px solid red ;
+            padding: 30px;
+           /* margin: 30px;*/
+           margin: 0px auto;
+           background-color: red;
+            /*content-box remain as it is 
+            but borde-box dont count padding, border so it remain its size same as its original 
+            /*box-sizing: content-box;*/
+           /* box-sizing: border-box;*/
+        }
+
+           
+
+
+           #id1{
+
+             height: 100px;
+            width: 100px;
+            border: 2px solid red ;
+            padding: 30px;
+           /* margin: 30px;*/
+           margin: 0px auto;
+           background-color: rgb(51, 255, 0);
+           margin-left: 50px;
+           margin-top: -50px;
+
+           }
+
+
+           
+        
+    </style>
+</head>
+<body>
+
+    <div id="id1">
+        content
+    </div>
+
+    <div id="id2">
+        content
+    </div>
+
+    <div id="id3">
+        content
+    </div>
+    <div id="id4">
+        content
+    </div>
+    <div id="id5">
+        content
+    </div>
+    <div id="id6">
+        content
+    </div>
+    <div id="id7">
+        content
+    </div>
+    
+    
+</body>
+</html>

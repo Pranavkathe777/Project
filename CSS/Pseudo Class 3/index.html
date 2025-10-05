@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        /* link related pseudo classes */
+        
+
+        /* Visited is when you click on it once Then its color changes */
+        #an1:visited{
+            color: rgb(0, 255, 221);
+        }
+
+        /* Hover means when cursor on it its color changes */
+
+        #an2:hover{
+            color: red;
+        }
+
+        button:hover{
+            background-color: yellow;
+            color: red;
+            border: white;
+        }
+
+        /* Active means its size changes when cursor on it */
+
+        #an3:active{
+            font-size: 40px;
+            
+        }
+
+
+
+        /* Input related pseudo classes */
+
+        #inp1:invalid{
+            color: red;
+        }
+        #inp1:valid{
+            color: green;
+        }
+
+        #inp2:required{
+            border-color: red;
+        }
+
+        #inp3:read-only{
+            color: red;
+        }
+
+        #inp4:disabled{
+            background-color: red;
+        }
+
+        #inp5:focus{
+            background-color: yellow;
+            color: red;
+        }
+
+        input[type="checkbox"]:checked{
+            height: 100px;
+            width: 100px;
+        }
+
+
+
+        
+    </style>
+</head>
+<body>
+
+    <!-- Link related pseudo classes -->
+     <br>
+     <hr>
+
+
+    <a href="https://www.google.com/search?q=dlk+petroleum&sca_esv=7550878c098e0420&sxsrf=AE3TifOeaBet3AoslDgWMvSlzKJg785l8g%3A1757012099950&ei=g-C5aKDbOZnk4-EP1fnDwAQ&oq=&gs_lp=Egxnd3Mtd2l6LXNlcnAiACoCCAAyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gIyBxAjGCcY6gJI1wpQAFgAcAF4AZABAJgBAKABAKoBALgBAcgBAPgBAZgCAaACCagCCpgDCfEFKF45JVp6FW2SBwExoAcAsgcAuAcAwgcDMi0xyAcH&sclient=gws-wiz-serp" id="an1">Click</a>
+
+    <a href="###" id="an2">Click</a>
+
+    <button>Hover</button>
+
+    <a href="#####" id="an3">active</a>
+
+    <br>
+    <hr>
+
+    <!-- Input related pseudo classes -->
+     <!--Valid, Invalid, Required, Readonly, focus, checked-->
+
+     <input type="email" id="inp1">
+     
+     <br>
+     <br>
+
+     
+
+     <form action="">
+        <input type="text" id="inp2" required>
+
+        <!-- Read only is used for only read the value you cannot abel to erase it -->
+        <input type="text" value="demo" id="inp3" readonly>
+
+        <!-- Diasable is used when that is not in use -->
+        <input type="text" name="" id="inp4" disabled>
+        
+
+        <!-- Focus attribute is used when we click on the perticular element -->
+
+        <input type="text" name="" id="inp5">
+
+
+        <!-- Checked attribute is used when we want to add alredy check in checkbox-->
+
+        <input type="checkbox" checked>
+
+
+
+        <input type="submit" name="" > 
+
+
+     </form>
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <!-- Selector are used to colou specific element which you want -->
+
+    <style>
+
+        /* Universal Selector  Denoted by (*)
+        un comment below during revision 
+        it also borders html/head/and all elements.
+
+            *{
+                border: 1px solid black;
+            } */
+
+
+        
+        
+            /* Element selector/Tag selector*/
+
+        p{
+
+            color: green;
+
+        }
+
+        /* Id selector (fastest selector) it is case sensetive donated by: (#) */
+
+        #demo{
+            color: red;
+        }
+
+        /* But Id selctor is validate for only unique only one time
+        It is not in rule to apply twice */
+
+
+        /* class selector Denoted by: (.) */
+        /* class selector can be used multiple times */
+        .newcls{
+            color: rgb(18, 18, 18);
+        }
+
+        /* Group selector Denoted by: (,) */
+        /* Group selector i used when i want to apply same property at different places */
+
+        #demo,.newcls{
+            background-color: pink;
+        }
+
+        /* Decendent Selector (space)*/
+
+        div p span{
+            color: grey;
+        }
+
+        /* Child combinator(>) */
+
+        div>p{
+            color: blue;
+        }
+
+
+        /* Attribute selector  tagName[attrName="value"] */
+
+        input[type="email"]{
+            background-color: green;
+        }
+
+        a[target="_blank"]{
+            color: red;
+        }
+
+
+          
+
+      
+    </style>
+
+</head>
+<body>
+
+    <p class="newcls">Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p id="demo">Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p class="newcls">Lorem ipsum dolor sit amet.</p>
+
+    <div>
+        <p>
+            <span>This is span  inside div</span>
+        </p>
+    </div>
+
+    <span> This is span outside div</span>
+
+
+    <div>
+        <p>pranav Kathe</p>
+    </div>
+
+
+
+    <input type="text" placeholder="Enter name">
+    <input type="email" placeholder="Enter email">
+    <input type="tel" placeholder="Enter Mobile">
+
+    <a href="" target="_blank">Click1</a>
+    <a href="">click2</a>
+
+    
+</body>
+</html>

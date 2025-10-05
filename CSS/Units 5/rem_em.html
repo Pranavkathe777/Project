@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        :root{
+            --bs-Fontsize:50px;
+            
+            
+        }
+
+        /* 1rem=1em=16px by default */
+
+
+        /* html is 1rem it is 50px
+        Rem is for html */
+        html{
+            font-size: 5px;
+            /* 1rem=50px */
+        }
+
+        /* one em is 100px
+        em is for div */
+        div{
+            font-size: 100px;
+            /* 1em=100px */
+        }
+
+
+        /* And according to em and rem p changes */
+        /* font-size: 2em also possible */
+        p{
+            font-size: em;
+        }
+
+/* 
+        calc function is used to add substract fixed proportion */
+        section{
+            height: 200px;
+            width: calc(100% - 200px);
+            background-color: red;
+        }
+
+        /* Home work
+        p{
+            font-size: var(--bs-Fontsize);
+        } */
+    </style>
+</head>
+<body>
+
+    <div>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores totam magnam ipsa earum deserunt culpa odio mollitia! Eum unde dolorum natus, magni eaque excepturi amet omnis sit similique quibusdam pariatur?
+        </p>
+    </div>
+
+    <br>
+    <hr>
+
+    <section></section>
+    <br>
+    <hr>
+
+
+    <p>Lorem ipsum dolor sit amet.</p>
+    
+</body>
+</html>

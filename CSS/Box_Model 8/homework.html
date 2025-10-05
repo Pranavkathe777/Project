@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overlapping Squares</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    div {
+      width: 100px;
+      height: 100px;
+      border: 2px solid black;
+    }
+
+    /* Top red */
+    #red {
+      background: red;
+      margin: 20px auto; /* center at top */
+    }
+
+    /* Yellow row */
+    #yellow1 {
+      background: yellow;
+      margin: -50px 0 0 calc(50% - 170px); /* overlap red, left */
+    }
+    #yellow2 {
+      background: yellow;
+      margin: -104px 0 0 calc(50% + 70px); /* overlap red, right */
+    }
+
+    /* Blue row */
+    #blue1 {
+      background: blue;
+      margin: -50px 0 0 calc(50% - 240px);
+    }
+    #blue2 {
+      background: blue;
+      margin: -104px 0 0 calc(50% + 140px);
+    }
+
+    /* Green row */
+    #green1 {
+      background: green;
+      margin: -50px 0 0 calc(50% - 310px);
+    }
+    #green2 {
+      background: green;
+      margin: -104px 0 0 calc(50% + 210px);
+    }
+  </style>
+</head>
+<body>
+  <div id="red"></div>
+  <div id="yellow1"></div>
+  <div id="yellow2"></div>
+  <div id="blue1"></div>
+  <div id="blue2"></div>
+  <div id="green1"></div>
+  <div id="green2"></div>
+</body>
+</html>

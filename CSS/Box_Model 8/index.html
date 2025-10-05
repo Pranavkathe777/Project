@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+
+    <style>
+        /*Important things for box model are content, padding, border, margin*/
+    div{
+        height: 100px;
+        width: 100px;
+        border-style: solid;
+        border-width: 5px;
+        background-color: yellow;
+        /*border-color: red;*/
+
+        /*If i only add color then it apply to whole text and bordre also if and only if
+        i didn't mention border color*/
+       /* color: blue;*/
+
+
+     /* border-top: 2px double red;
+      border-bottom: 2px solid green;
+      border-right: 2px solid blue;
+      border-left: 2px solid rgb(16, 56, 214);*/
+
+      /*Short-cut is*/
+      border: 5px groove red;
+
+      /*Border radius is curvness of edges*/
+
+      /*It is for top left and bottom right*/
+     /* border-radius: 20px 20px;*/
+
+      /*It is for cloclwise*/
+      /*border-radius: 10px 20px 100px 150px;*/
+
+
+      /*It is for top/bottom and direction */
+     /* border-top-left-radius: 20px 70px;
+      border-top-right-radius: 20px 70px;
+      border-bottom-left-radius: 20px 70px;
+      border-bottom-right-radius: 20px 70px;*/
+
+
+
+
+
+      /*Padding is The space in between content and border*/
+
+      /*padding-top: 20px;
+      padding-right: 20px;
+      padding-bottom: 20px;
+      padding-left: 20px;*/
+
+      /*Short-cut is */
+
+    /*          t    r     b    l    */
+     /* padding: 30px 30px 30px 30px;*/
+
+
+     /*all side*/
+     padding: 20px;
+
+     /*Not allowed*/
+    /* padding: -20px;*/
+
+    /*Margin :creates space outside border */
+    /*margin-top: 30px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;*/
+
+    /*margin: 10px 20px 30px 40px;*/
+
+    /*  top/bottom left/right*/
+    /*margin: 10px 20px;*/
+    /*margin: 100px;*/
+
+
+    /*Used for overlap*/
+   /* margin-top: -100px;*/
+
+
+
+
+
+
+    
+    }
+
+
+    #demo2{
+         height: 100px;
+        width: 100px;
+        border-style: solid;
+        border-width: 5px;
+         border: 5px groove red;
+          padding: 20px;
+         background-color: blue;
+          margin-top: -50px;
+         margin-left: 50px;
+    }
+    </style>
+</head>
+<body>
+
+    <div id="demo1">
+
+        content
+
+    </div>
+
+    <div id="demo2">
+
+        content
+    
+    </div>
+    
+</body>
+</html>

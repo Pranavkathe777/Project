@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element</title>
+
+    <style>
+
+        /* Element related pseudo classes */
+
+        h1::before{
+            content: "Hello";
+            color: red;
+        }
+
+        h1::after{
+            content: "Everyone";
+            color: blue;
+        }
+
+        /* Text related pseudo classes */
+
+        p::first-letter{
+            color:red;
+            font-size: 30px;
+        }
+
+        p::first-line{
+            background-color: yellow;
+        }
+
+        input::placeholder{
+            color: red;
+        }
+
+
+        /* When we select then its background color changes to yellow
+        and its text color changes to red */
+        span::selection{
+            background-color: yellow;
+            color: red;
+        }
+
+/* 
+        span{
+
+            /* It means any single click on paragram it select all 
+            user-select: all;
+
+            Double click and select 
+            user-select: auto;
+
+
+            Not select any single word any how
+            user-select: none;
+             } */
+
+ </style>
+</head>
+<body>
+
+    <h1>Welcome,</h1>
+
+    <br>
+    <hr>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, provident, maxime temporibus perspiciatis quasi inventore beatae molestiae minima harum eius molestias. Laboriosam, doloribus voluptas dolore doloremque minima repellat expedita ducimus!</p>
+
+    <input type="text" placeholder="Enter Name"><br>
+
+    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil vitae voluptas ducimus labore consequatur, possimus sunt quas fuga illum consequuntur beatae quibusdam cum eaque molestiae cumque facere doloremque error? Sunt.</span>
+    
+</body>
+</html>

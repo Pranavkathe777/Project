@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Units</title>
+
+    <style>
+
+        /* Absolute is fixed  */
+        /* Absolute units: px/cm/mm/in */
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+        }
+
+        
+        
+
+        /* Relative is flexiable */
+        /* Relative Units: %/vh(for height in percent)/vw(for width in percentage) */
+
+        img{
+            height: 100px;
+            width: 50%;
+
+        }
+
+        img{
+            height: 100px;
+            width: 100px;
+        }
+
+        section{
+            height: 100px;
+            width: 50%;
+            border: 2px solid gray;
+        }
+
+        div{
+            height: 100px;
+            width: 50%;
+            background-color: red;
+        }
+
+        /* Here i used vh and vw it is not depend on parent so it takes size of all screen */
+
+        /* div{
+            height: 100vh;
+            width: 100vw;
+            background-color: red;
+        } */
+
+
+    </style>
+</head>
+<body>
+
+     <p>Lorem ipsum dolor sit amet.</p>
+     <br>
+     <hr>
+
+
+    <div></div>
+    <br>
+    <hr>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAGYQGKPNOat19s3o_Vp6Vq--SzSCDMUFNKw&s" alt="">
+    <br>
+    <hr>
+
+
+
+   <img src="https://organicindia.com/cdn/shop/files/website-banner-1920x600.jpg?v=1751021100" alt="">
+   <br>
+   <hr>
+
+
+   <!-- Here section is parent and div is child so according to that they adjust themselve -->
+   <section>
+    <div></div>
+   </section>
+
+   
+    
+</body>
+</html>

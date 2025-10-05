@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Flex box</title>
+
+    <style>
+
+        section{
+            height: 500px;
+            border: 2px solid red;
+            display: flex;
+            flex-wrap: wrap;
+
+            /*align flex item vertically :- it depends on display flex.....!!!! */
+
+            /*By default:- comment height only for this */
+           /* align-items: stretch;*/
+
+            /*It align item at top left*/
+          /* align-items: flex-start;*/
+
+          /*It align item at bottom left*/
+          /*align-items: flex-end;*/
+
+          /*it align item at right center/ if i convert in column then it is at middle center */
+          align-items: center;
+
+         /* for proper center*/
+         justify-content: center;
+
+
+
+
+        }
+        div{
+            height: 100px;
+            width: 100px;
+            border: 1px solid black;
+        }
+
+
+        #item1{
+            /*it is child property but display flex is compulsory
+            It shows element at top */
+           /* align-self: flex-start ;*/
+
+           background-color: yellow;
+
+
+           /*Order gives by your own but last showm element having higher order
+           and first shown element having lower order*/
+           order: 4;
+
+
+           /*flex grow by default is zero when we give one then it takes remaning space and expand itself horizontally*/
+          flex-grow: 1;
+        }
+
+          #item2{
+            /*it is child property but display flex is compulsory
+            it shows the element at center*/
+            /*align-self: center ;*/
+            order: 3;
+
+            /*flex grow by default is zero when we give one then it takes remaning space and expand itself horizontally
+            But in 2 it expant twice the previous ones*/
+          flex-grow: 2;
+        }
+
+
+          #item3{
+            /*it is child property but display flex is compulsory
+            it shows the element at bottom*/
+           /* align-self: flex-end ;*/
+           order: 2;
+        }
+
+          #item4{
+            /*it is child property but display flex is compulsory
+            it shows the element at top*/
+          /*  align-self: flex-start ;*/
+          order: 1;
+
+          
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <section>
+        <div id="item1">1</div>
+        <div id="item2">2</div>
+        <div id="item3">3</div>
+        <div id="item4">4</div>
+    </section>
+    
+</body>
+</html>

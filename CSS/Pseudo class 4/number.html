@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number related</title>
+    <style>
+
+        /* It is like a global decleration  */
+
+        :root{
+
+            /* backcolor it means background-color
+            txtcolor it means words color we will used any name  */
+
+        --bs-backcolor:black;
+        --bs-txtcolor:white;
+        --bs-size:40px;
+        }
+
+        /* For first line */
+        li:first-child{
+            background-color: red;
+        }
+
+        /* for last line */
+        li:last-child{
+            background-color: yellow;
+        }
+
+        /* here we used even/odd/or any number that represent preticular line */
+        li:nth-child(even){
+            background-color: blue;
+        }
+
+        /* For empty lines */
+        li:empty{
+            background-color: pink;
+        }
+
+
+        /* Below p and span style is used for sevral lines but 
+        if i want thousend of lines then used root  */
+        /* p{
+            background-color: black;
+            color: white;
+        }
+
+        span{
+            background-color: black;
+            color: white;
+        } */
+
+        p{
+            background-color: var(--bs-backcolor);
+            color: var(--bs-txtcolor);
+        }
+
+        span{
+            background-color:var(--bs-backcolor);
+            color: var(--bs-txtcolor);
+            font-size: var(--bs-size);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Number related pseudo classes -->
+     <!-- If we change data at that condition also it changes color -->
+
+    <ul>
+        <li>item</li>
+        <li>item</li>
+        <li>item</li>
+        <li></li>
+        <li>item</li>
+        <li>item</li>
+        <li></li>
+        <li>item</li>
+         <li>item</li>
+    </ul>
+
+
+    <div>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <span>Lorem ipsum dolor sit amet.</span><br>
+        <span>Lorem ipsum dolor sit amet.</span><br>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    
+</body>
+</html>

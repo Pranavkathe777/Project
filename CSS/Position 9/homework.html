@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overlapping Squares</title>
+  <style>
+    #container {
+      position: relative;
+      width: 400px;
+      height: 300px;
+      margin: 50px auto;
+      border: 1px solid black;
+      background-color: grey;
+    }
+
+    #red {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: red;
+      margin-left: 160px;
+      margin-top: 0;
+      z-index: 5;
+    }
+
+    #yellow1 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: yellow;
+      margin-left: 100px;
+      margin-top: 60px;
+      z-index: 3;
+    }
+
+    #yellow2 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: yellow;
+      margin-left: 220px;
+      margin-top: 60px;
+    }
+
+    #blue1 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: blue;
+      margin-left: 60px;
+      margin-top: 120px;
+      z-index: 2;
+    }
+
+    #blue2 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: blue;
+      margin-left: 260px;
+      margin-top: 120px;
+    }
+
+    #green1 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: green;
+      margin-left: 20px;
+      margin-top: 180px;
+    }
+
+    #green2 {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      border: 2px solid black;
+      background: green;
+      margin-left: 300px;
+      margin-top: 180px;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="red"></div>
+    <div id="yellow1"></div>
+    <div id="yellow2"></div>
+    <div id="blue1"></div>
+    <div id="blue2"></div>
+    <div id="green1"></div>
+    <div id="green2"></div>
+  </div>
+</body>
+</html>

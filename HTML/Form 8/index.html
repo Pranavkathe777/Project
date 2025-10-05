@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form tag</title>
+</head>
+<body>
+
+  <form>
+    <label>Enter Name:</label>
+    <input type="text">
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- I want to blink cursor when i press on label also // but both for and id are same -->
+   <form>
+    <label for="A">Enter Name:</label>
+    <input type="text" id="A">
+  </form>
+  <br>
+  <hr>
+
+
+
+  <!-- For placeholder -->
+
+    <form>
+    <label for="A">Enter Name:</label>
+    <input type="text" id="A" placeholder="Enter Name">
+  </form>
+  <br>
+  <hr>
+
+
+   <!-- For Demo -->
+
+  <form>
+    <label for="A">Enter Name</label>
+    <input type="text" id="A" placeholder="Name" value="Demo">
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- For Submit -->
+
+  <form>
+    <label for="A">Enter Your Name</label>
+    <input type="text" id="A" placeholder="Enter name" >
+    
+    <input type="submit">
+  </form>
+
+  <br>
+  <hr>
+
+  <form>
+    <label for="A">Enter Your Name</label>
+    <input type="text" id="A" placeholder="Enter name" >
+    
+    <input type="submit" value="Done">
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- For Reset -->
+
+  <form>
+    <label for="A">Enter Name</label>
+    <input type="text" id="A" placeholder="Name">
+    <input type="submit" value="Done">
+    <input type="reset">
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- To send gathered information at backend using name -->
+
+  <form>
+
+    <label for="A">Enter name</label>
+    <input type="text" id="A"  placeholder="Name" name="A">
+
+    <br>
+    <br>
+
+    <label for="A">Password</label>
+    <input type="password" id="A" placeholder="password" name="A">
+    <br>
+    <br>
+
+    <input type="submit">
+
+  </form>
+  <br>
+  <hr>
+
+
+
+  <!-- To send data using post method it not shows data at index -->
+
+
+  <form method="post">
+     <label for="A"> Enter Name</label>
+     <input type="text" name="A" id="A">
+     <label for="A">Password </label>
+     <input type="password" name="A" id="A">
+     <input type="submit">
+  </form>
+  <br>
+  <hr>
+
+
+
+  <!-- Action For send data to the file (here i used another file as sucess.html) -->
+
+  <form action="sucess.html">
+
+      <label for="A"> Enter Name</label>
+     <input type="text" name="A" id="A">
+     <label for="A">Password </label>
+     <input type="password" name="A" id="A">
+     <input type="submit">
+    
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- Checkbox -->
+   
+ 
+  <form>
+    <label for="html">HTML</label>
+    <input type="checkbox" name="'Tech" id="html"> 
+    <br>
+     <label for="css">CSS</label>
+    <input type="checkbox" name="'Tech" id="html">
+    <br> 
+     <label for="html">HTML</label>
+    <input type="checkbox" name="'Tech" id="html">
+    <br>
+     <label for="html">HTML</label>
+    <input type="checkbox" name="'Tech" id="html">
+
+    <input type="submit">
+
+  </form>
+  <br>
+  <hr>
+
+
+  <!-- But above checkbox showing on value at url so if i want to show actual value
+  so i used value attribute -->
+
+    <form>
+    <label for="html">HTML</label>
+    <input type="checkbox" name="'Tech" id="html" value="html"> 
+    <br>
+     <label for="css">CSS</label>
+    <input type="checkbox" name="'Tech" id="css" value="css">
+    <br> 
+     <label for="Bootstrap">Bootstrap</label>
+    <input type="checkbox" name="'Tech" id="html" value="Bootstrap">
+    <br>
+     <label for="Js">Js</label>
+    <input type="checkbox" name="'Tech" id="Js" value="Js">
+
+    <input type="submit">
+
+  </form>
+  <br>
+  <hr>
+
+
+
+  <!-- radio for selection of one value only -->
+   <!-- But here name must be same because we selecting only one among 3 -->
+
+  <form>
+    <label>Select Gender</label><br>
+    <input type="radio" name="Gender" value="male">
+    <label for=>Male</label><br>
+    <input type="radio" name="Gender" value="female">
+    <label>female</label><br>
+    <input type="radio" name="Gender" value="other">
+    <label>Other</label>
+    <input type="submit">
+    <!-- 
+  for submittion using image -->
+
+
+  <input type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNJDOLZIrCNXNUEWL0xA9JZ7Ci4YMqlWkUtQ&s" height="50">
+  </form>
+
+  <br>
+  <hr>
+
+<!-- 
+  input type hidden it is used for store data in perticular fixed field
+   Example := When we get direct call regarding to perticular class ex. java Here i always got java at url -->
+
+   <form>
+    
+   <input type="hidden" name="course" value="Java">
+       <form>
+    <label for="html">HTML</label>
+    <input type="checkbox" name="'Tech" id="html" value="html"> 
+    <br>
+     <label for="css">CSS</label>
+    <input type="checkbox" name="'Tech" id="css" value="css">
+    <br> 
+     <label for="Bootstrap">Bootstrap</label>
+    <input type="checkbox" name="'Tech" id="html" value="Bootstrap">
+    <br>
+     <label for="Js">Js</label>
+    <input type="checkbox" name="'Tech" id="Js" value="Js">
+
+    <input type="submit">
+
+  </form>
+  <br>
+  <hr>
+
+
+ <!-- For selection of files -->
+
+ <form>
+  <input type="file" accept=".jpg,.pdf">
+ </form>
+ <br>
+ <hr>
+
+
+ <!-- For date -->
+
+ <form>
+  <input type="date">
+
+  <!-- Also for specific range -->
+   <input type="date" min="2025-08-29" max="2025-08-31" >
+ </form>
+ <br>
+ <hr>
+
+
+ <!-- HTML 5 -->
+
+
+<form>
+  
+ <input type="email" placeholder="email">
+ <input type="tel" name="" id="">
+ <input type="time" name="" id="">
+ <input type="datetime-local" name="" id="">
+ <input type="week" name="" id="">
+ <input type="month" name="" id="">
+ <input type="url" name="" id="">
+ <input type="search" name="" id="">
+ <input type="number" min="0" max="10">
+ <input type="color" name="" id="">
+ <input type="range" value="" min="0"  max="200" step="5">
+
+ <input type="submit" name="" id="">
+
+
+</form>
+<br>
+<br>
+<br>
+<hr>
+
+
+
+<!-- select and option -->
+
+<form action="">
+  <select name="languages" id="">
+    <option disabled selected>Select language</option>
+    <option value="English">En</option>
+    <option value="Marathi">Mar</option>
+    <option value="Hindi">Hin</option>
+  </select>
+
+<!-- 
+  text area -->
+
+  <textarea name="" id=""></textarea>
+  <textarea name="" id="" placeholder="Enter data" rows="10" cols="20"></textarea>
+
+   
+</form>
+
+
+
+
+
+
+  
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <style>
+
+        /*It position static is by default position & it is not affected any left/right allignment*/
+       /* h1{
+            position:static;
+        }*/
+
+
+        div{
+            height: 100px;
+            width: 100px;
+            border: 1px solid red;
+
+        /*It is mendetory to mention position before allignment*/
+            /*position: relative;
+            left: 100px;*/
+        }
+
+        #demo1{
+
+            height: 100px;
+            width: 100px;
+            background-color: yellow;
+            border: 1px solid red;
+
+            /*When we used an absolute position then it breaks normal flow and it also overlaps */
+            position: absolute;
+             bottom: 10px;
+            right: 20px;
+        }
+
+
+        section{
+            position: relative;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+
+    <h1>Pranav Kathe</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam nobis reprehenderit veritatis ut ab. Pariatur, ratione dolores consectetur possimus corrupti iusto perspiciatis sapiente magnam tempora accusantium minus, aspernatur tenetur cupiditate?</p>
+    
+    <div>
+        This is division tag
+    </div>
+
+    <div id="demo1">
+
+
+       
+
+    </div>
+</body>
+</html>
